@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Fatemeh
 
-Building for the web since before centering a div was easy. **9+ years** of experience turning caffeine into clean, scalable code. I'm a **Front-End Enthusiast** obsessed with pixel-perfect UIs and reusable architectures. 
+Front-End Engineer turning complex ideas into simple, accessible products. Interested in how AI changes the way we design, build and use software. 
 
 ### 🛠️ Tech Stack & Trendy Tools
 
